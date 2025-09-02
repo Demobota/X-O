@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  height: 100vh;               /* full screen height */
+  display: flex;
+  justify-content: center;     /* horizontal */
+  align-items: center;  
+  flex-direction: column;       /* vertical */
+}
+
+.contain {
+  width: 900px;
+  height: 900px;
+  background: grey;
+  display:grid;
+  grid-template-columns: 300px 300px 300px;
+  grid-template-rows: 300px 300px 300px;
+}
+.contain>.box{
+    background-color:blue;
+    border: greenyellow 3px solid;
+    display: flex;
+    justify-content: center;     /* horizontal */
+    align-items: center;
+    font-size: 200px;
+    color: red;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
